@@ -2,7 +2,7 @@
 
 Before starting to use the canvas layer, it is required to have the layer deployed through AWS Serverless Application Repository or AWS Lambda console, you may refer [[Getting Started|Getting Started]] for details.
 
-Following is an example where a Lambda function is using the canvas layer to generate PNG graphic with colored text and circle rendered. There is no environment variable setting is required in this example.
+Following is an example where a Lambda function uses the canvas layer to generate PNG graphic with colored text and circle rendered. There is no environment variable setting is required in this example.
 
 ## Function structure
 
