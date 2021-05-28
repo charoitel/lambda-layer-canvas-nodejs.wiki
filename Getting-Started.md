@@ -36,4 +36,4 @@ Once you have your AWS account ready, there are two ways to deploy [lambda-layer
 
 ## Using canvas layer
 
-After the deployment is commpleted, you may refer to [[Using Canvas Layer|Using Canvas Layer]] and follow an example where a Lambda function uses the canvas layer to generate PNG graphic with colored text and circle rendered.
+After the deployment is completed, you may refer to [[Using Canvas Layer|Using Canvas Layer]] and follow an example where a Lambda function uses the canvas layer to generate PNG graphic with colored text and circle rendered.
