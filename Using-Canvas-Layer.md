@@ -6,7 +6,7 @@ Following is an example where a Lambda function uses the canvas layer to generat
 
 ## Function structure
 
-The setup of the function may look like the following structure. For font file, you may use any supported font file you like, in this example, we are going to use DejaVu Sans which could be originally found in Amazon Linux 2 instance.
+The setup of the function may look like the following structure. For font file, you may use any supported font file you like, in this example, we are going to use DejaVu Sans which could be originally found in Amazon Linux 2 EC2 instance.
 
 ```
 /var/task/
