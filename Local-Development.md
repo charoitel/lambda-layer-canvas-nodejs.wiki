@@ -1,10 +1,7 @@
 # Develop using local tool
 
-Like what you do when creating new Node.js application, first you may execute the following command in your target directory for your application.
+Like what you do when creating new Node.js application, first you may execute the ```npm init``` command in your target directory for your application.
 
-```bash
-npm init
-```
 Once your application is setup and ready, you may have to simulate AWS Lambda environment in your application. According to [AWS Lambda documentation](https://docs.aws.amazon.com/lambda/latest/dg/configuration-layers.html) for each Lambda runtime including the Node.js runtime, "the PATH variable includes specific folders in the /opt directory. If you define the same folder structure in your layer .zip file archive, your function code can access the layer content without the need to specify the path."
 
 You may follow the following steps to enable the AWS Lambda environment simulation in your local environment.
