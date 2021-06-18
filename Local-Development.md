@@ -19,4 +19,4 @@ The ```canvas``` dependency is added into your ```package.json``` with the speci
   }
 ```
 
-Your application is now ready to use the canvas layer when running on AWS Lambda environment. In order to run your application on AWS Lambda, you may have to deploy it using .zip file archives, please check [AWS Lambda documentation](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-package.html#gettingstarted-package-zip) for details.
+Your application is now ready to use the canvas layer when running on AWS Lambda environment. In order to run your application on AWS Lambda, you may have to deploy it using .zip file archives, please check [AWS Lambda documentation](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-package.html#gettingstarted-package-zip) for further details.
