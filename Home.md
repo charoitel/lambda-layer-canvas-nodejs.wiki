@@ -28,6 +28,6 @@ Since AWS Lambda is a secure and isolated runtime and execution environment, thi
 
 ## Getting started
 
-To get started, please visit https://github.com/charoitel/lambda-layer-canvas-nodejs/wiki/Getting-Started
+To get started, please visit [[Getting Started|Getting Started]]
 
 Made with ❤️ by Charoite Lee. Available on the [AWS Serverless Application Repository](https://aws.amazon.com/serverless)
